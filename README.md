@@ -20,3 +20,4 @@ I design and ship fast, focused web and mobile products for real campus and ever
 - **LinkedIn:** [linkedin.com/in/ewoke-lenny-bryan](https://www.linkedin.com/in/ewoke-lenny-bryan)
 - **X (Twitter):** [@el_dbryan](https://x.com/el_dbryan)
 - **Email:** garailabs@gmail.com
+- **Instagram:** [@el_dbryan](https://www.instagram.com/el_dbryan)
